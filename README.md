@@ -1,4 +1,3 @@
-<!DOCTYPE html>
 <html lang="ru">
 	<head>
 		<meta charset="UTF-8">
@@ -8,7 +7,7 @@
 			body {
 				background: #504090;
 				color: #ffffff;
-				font-size: 24px;
+				font-size: 32px;
 			}
 			.wrapper {
 				display: flex;
